@@ -1,5 +1,4 @@
-Welcome to the tesseract-georgian wiki!
-
+[Welcome to the tesseract-georgian wiki!](https://github.com/uoxyc/tesseract-georgian/wiki/Home/)
 
 
 
