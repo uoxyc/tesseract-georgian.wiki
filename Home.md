@@ -6,6 +6,20 @@
  A set of files used to train [tesseract](https://code.google.com/p/tesseract-ocr/) to read Georgian
  Mkhedruli script.
 
+https://tesseract-ocr.github.io/tessapi/5.x/a01814.html
+
+Advanced API
+
+The following methods break TesseractRect into pieces, so you can get hold of the thresholded image, get the text in different formats, get bounding boxes, confidences etc. [More...](https://tesseract-ocr.github.io/tessapi/5.x/a01814.html#details)
+
+The following methods break TesseractRect into pieces, so you can get hold of the thresholded image, get the text in different formats, get bounding boxes, confidences etc.
+
+<img width="958" height="365" alt="image" src="https://github.com/user-attachments/assets/17133bad-15a7-45d7-885a-f27df9879fad" />
+
+# https://www.bib.uni-mannheim.de/
+
+
+
 ## File manifest
 
 - **kat.word.bigrams.clean**: A list of the 40,000 most frequent word bigrams in the text of the Georgian-language Wikipedia, in descending order of frequency
