@@ -18,6 +18,7 @@ The following methods break TesseractRect into pieces, so you can get hold of th
 
 # https://www.bib.uni-mannheim.de/
 
+<img width="944" height="540" alt="image" src="https://github.com/user-attachments/assets/e209e9f1-a35a-41d8-87d0-3279ccaf98f9" />
 
 
 ## File manifest
